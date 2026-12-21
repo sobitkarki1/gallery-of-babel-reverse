@@ -42,10 +42,20 @@ header {
 h1 {
   margin: 0;
   font-family: Georgia, "Times New Roman", serif;
-  font-size: clamp(2.8rem, 8vw, 5.7rem);
+  font-size: clamp(2.4rem, 5vw, 4rem);
   font-weight: 500;
   line-height: 0.94;
   letter-spacing: -0.045em;
+}
+
+a {
+  color: #61d3c4;
+  text-decoration-thickness: 1px;
+  text-underline-offset: 3px;
+}
+
+a:hover {
+  color: #8ce5d9;
 }
 
 .intro {

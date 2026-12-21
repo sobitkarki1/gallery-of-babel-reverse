@@ -1,6 +1,6 @@
-# Babel Image Finder
+# Gallery of Babel Image Finder
 
-A browser-only tool that uploads an image and calculates its exact Gallery of Babel exhibit number.
+A browser-only tool for [galleryofbabel.com](https://galleryofbabel.com) that uploads an image and calculates its exact exhibit number.
 
 ## Run
 
